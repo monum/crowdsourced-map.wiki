@@ -19,16 +19,45 @@ if you don't use vscode
   * Copy the https link
   * open your terminal
   * type `git clone <link>`  
-_Note_: replace `"<link>"` with the https link you copied
+_Note_: replace `<link>` with the https link you copied
 
 ## Edit the app config
-Some of the basic features of the app can be modified by editing the app config, in the project folder, go into the "src" folder and open the "app-config.json. Now we can start changing some basic features.
+Some of the basic features of the app can be modified by editing the app config, in the project folder, go into the `src` folder and open the `app-config.json`. Now we can start changing some basic features.
 
-### The name property
+### name property
 You can change the name displayed at the top of app, by changing `name`.  
-_Example_; I want the name to `my app`, I'll simply the name property to `"name": "my app"`
+_Example_; I want the name to `my app`, I'll simply set the name property like this `"name": "my app"`
 
-### The homepage property
+### homepage property
 This is what comes after the base url in the app's url  
-_Example_; I want the homepage to `new-map`, I'll simply the name property to `"homepage": "/new-map"`  
-_Note_; The value cannot have any space, special characters or numbers
+_Restrictions_; The value cannot have any space, special characters or numbers  
+_Example_; I want the homepage to `new-map`, I'll simply set the homepage property like this `"homepage": "/new-map"`  
+
+
+### map-style property
+This controls the style of the map, the map style is customizable  
+_Restrictions_; The value of this property has to be a valid map stlye string gotten from mapbox, or the app will break  
+_Example_; I want to change the style to `mapbox://styles/mapbox/dark-v10`, I'll simply set the map-style property like this `"map-style": "mapbox://styles/mapbox/dark-v10"`
+
+### SECRET_KEYS
+These keys give the app access to the APIs it needs for certain data. These **CANNOT** be modified to any effect in the `app-config.json` file. They have to set as environment variables or secret keys in the run-time environment, for security reasons.  
+
+To set values for these keys, you must create an account on their corresponding websites. For the `MAPBOX_API_KEY`, You need to create an account on the mapbox website and get an api key. For the `AIRTABLE_API_KEY`, you need to create an account on the airtable website and get api. These keys should be set in the environment where you're hosting the app. Simply google `how to set secret keys on` followed by the platform you're hosting the app on, for example `how to set secret keys on github`, then name the secret key as the value on that key.
+
+_Restrictions_; 
+* The API keys must be valid keys gotten from their respective websites
+* The `name` of the secret key you set in your environment must match up to the `value` property of that key in the `app-config.json` file
+* If you plan to deploy with the github workflow set up in the project file, the environment you set your keys in must be named `PROD`, or you can modify the workflow
+
+  
+_Example_; I want to set my `MAPBOX_API_KEY` to `a-new-valid-mapbox-key` and I am using github, I'll simply navigate to the `Environments` section, create a new environment called `PROD`, click to enter the environment, and click `add secret` in the `Environment Secrets` section. I would the enter `REACT_APP_MAPBOX_ACESS_TOKEN` as the name and `a-new-valid-key` as the value.
+
+### URL
+These hold the URLs for the APIs the app needs for certain data, To get values for these URLs you must create an account on their corresponding websites. For the `MAPBOX_URL`, You need to create an account on the mapbox website and get a base URL. For the `AIRTABLE_URL`, you need to create an account on the airtable website and get a base URL.
+
+_Restrictions_; The URL values must be valid URL string gotten from their respective websites  
+_Example_; I want to set my `MAPBOX_URL` to `a-valid-mapbox-url`, I'll simply set the `value` property of `MAPBOX_URL` like this  
+ `"MAPBOX_URL": {
+      "description": "The mapbox URL the map uses",
+      "value": "a-valid-mapbox-url"
+    }`
