@@ -57,9 +57,20 @@ These hold the URLs for the APIs the app needs for certain data, To get values f
 
 _Restrictions_; The URL values must be valid URL string gotten from their respective websites  
 _Example_; I want to set my `MAPBOX_URL` to `a-valid-mapbox-url`, I'll simply set the `value` property of `MAPBOX_URL` like this  
- `"MAPBOX_URL": {
-      "description": "The mapbox URL the map uses",
-      "value": "a-valid-mapbox-url"
-    }`
+ `"MAPBOX_URL": {`  
+      `"description": "The mapbox URL the map uses",`  
+      `"value": "a-valid-mapbox-url"`  
+    `}`
 
 ## Test the app
+After editing some of the details of the app, you might want to check to make sure everything works like it should. 
+
+### set your environment variables locally
+* create file in your `src` folder and call it `.env`
+* on the first line put `REACT_APP_AIRTABLE_API_KEY=<your airtable api key>`, replace `<your airtable api key>` with the api key you get from your airtable account 
+* on the second line put `REACT_APP_MAPBOX_ACCESS_TOKEN=<your mapbox api key>`, replace `<your mapbox api key>` with the api key you get from your mapbox account
+
+### start the app on a local server
+* open up your terminal in the project directory
+* run `npm install`, to install all the necessary dependencies and then
+* run `npm start` the app should open on your browser
