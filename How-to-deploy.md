@@ -19,8 +19,16 @@ if you don't use vscode
   * Copy the https link
   * open your terminal
   * type `git clone <link>`  
-Note: replace `"<link>"` with the https link you copied
+_Note_: replace `"<link>"` with the https link you copied
 
-## Edit the config
-Some of the basic features of the app can be modified by editing the app config, in the project folder, go into the "src" folder and open the "app-config.json
-* 
+## Edit the app config
+Some of the basic features of the app can be modified by editing the app config, in the project folder, go into the "src" folder and open the "app-config.json. Now we can start changing some basic features.
+
+### The name property
+You can change the name displayed at the top of app, by changing `name`.  
+_Example_; I want the name to `my app`, I'll simply the name property to `"name": "my app"`
+
+### The homepage property
+This is what comes after the base url in the app's url  
+_Example_; I want the homepage to `new-map`, I'll simply the name property to `"homepage": "/new-map"`  
+_Note_; The value cannot have any space, special characters or numbers
