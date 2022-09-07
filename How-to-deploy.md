@@ -61,3 +61,5 @@ _Example_; I want to set my `MAPBOX_URL` to `a-valid-mapbox-url`, I'll simply se
       "description": "The mapbox URL the map uses",
       "value": "a-valid-mapbox-url"
     }`
+
+## Test the app
