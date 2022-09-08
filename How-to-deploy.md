@@ -22,30 +22,51 @@ if you don't use vscode
 _Note_: replace `<link>` with the https link you copied
 
 ## Change the Logos
+You can change the logo at the top of the page and the logo in the app's tab.
+
+### The logo at the top of the page
+* Your image must have the `.png` extension, if it doesn't you can convert it using any number of online image converters 
+* Rename your image `main-logo`
+* After following the first two steps you should have an image called `main-logo` and it should have the extension `.png`
+* Navigate to the project folder, then the `src` folder, and then the `images` folder
+* Replace the image here named `main-logo` or `main-logo.png` with your image
+
+### The logo on the page's tab
+Convert your image to an icon, which in this case is an image with the `.ico` extension, this one icon needs to have the resolutions, `64x64`, `32x32`, `24x24`, and `16x16`. You also need 2 copies of your image with ".png" extensions but different resolutions or sizes, `192x192`, `512x512`. To achieve this you can find image converters online that allow choose the converted image resolution or size.
+
+
+Alternatively, you can simply get one `.ico` image with any resolution, and a png with any resolution, however this would result in an un-optimized experience.
+
+
+**If you're getting multiple icons with multiple resolutions(Recommended):**
+* Get one icon with resolutions of `64x64`, `32x32`, `24x24`, and `16x16` and name it 
+* Get another icon with a resolution of `192x192`
+* Get another icon with a resolution of `512x512`
+* name
 
 ## Edit the app config
 Some of the basic features of the app can be modified by editing the app config, in the project folder, go into the `src` folder and open the `app-config.json`. Now we can start changing some basic features.
 
-### name property
+### `name` property
 You can change the name displayed at the top of app, by changing `name`.  
 _Example_; I want the name to `my app`, I'll simply set the name property like this `"name": "my app"`
 
-### title property
+### `title` property
 You can change the name displayed on the app's tab, by changing `title`.  
 _Example_; I want the name to `my app title`, I'll simply set the name property like this `"title": "my app title"`
 
-### homepage property
+### `homepage` property
 This is what comes after the base url in the app's url  
 _Restrictions_; The value cannot have any space, special characters or numbers  
 _Example_; I want the homepage to `new-map`, I'll simply set the homepage property like this `"homepage": "/new-map"`  
 
 
-### map-style property
+### `map-style` property
 This controls the style of the map, the map style is customizable  
 _Restrictions_; The value of this property has to be a valid map stlye string gotten from mapbox, or the app will break  
 _Example_; I want to change the style to `mapbox://styles/mapbox/dark-v10`, I'll simply set the map-style property like this `"map-style": "mapbox://styles/mapbox/dark-v10"`
 
-### SECRET_KEYS
+### `SECRET_KEYS`
 These keys give the app access to the APIs it needs for certain data. These **CANNOT** be modified to any effect in the `app-config.json` file. They have to set as environment variables or secret keys in the run-time environment, for security reasons.  
 
 To set values for these keys, you must create an account on their corresponding websites. For the `MAPBOX_API_KEY`, You need to create an account on the mapbox website and get an api key. For the `AIRTABLE_API_KEY`, you need to create an account on the airtable website and get api. These keys should be set in the environment where you're hosting the app. Simply google `how to set secret keys on` followed by the platform you're hosting the app on, for example `how to set secret keys on github`, then name the secret key as the value on that key.
@@ -58,7 +79,7 @@ _Restrictions_;
   
 _Example_; I want to set my `MAPBOX_API_KEY` to `a-new-valid-mapbox-key` and I am using github, I'll simply navigate to the `Environments` section, create a new environment called `PROD`, click to enter the environment, and click `add secret` in the `Environment Secrets` section. I would the enter `REACT_APP_MAPBOX_ACESS_TOKEN` as the name and `a-new-valid-key` as the value.
 
-### URL
+### `URL`
 These hold the URLs for the APIs the app needs for certain data, To get values for these URLs you must create an account on their corresponding websites. For the `MAPBOX_URL`, You need to create an account on the mapbox website and get a base URL. For the `AIRTABLE_URL`, you need to create an account on the airtable website and get a base URL.
 
 _Restrictions_; The URL values must be valid URL string gotten from their respective websites  
@@ -79,4 +100,5 @@ After editing some of the details of the app, you might want to check to make su
 ### start the app on a local server
 * open up your terminal in the project directory
 * run `npm install`, to install all the necessary dependencies and then
-* run `npm start` the app should open on your browser
+* run `npm start` 
+* the app should open on your browser
