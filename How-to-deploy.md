@@ -32,17 +32,17 @@ You can change the logo at the top of the page and the logo in the app's tab.
 * Replace the image here named `main-logo` or `main-logo.png` with your image
 
 ### The logo on the page's tab
-Convert your image to an icon, which in this case is an image with the `.ico` extension, this one icon needs to have the resolutions, `64x64`, `32x32`, `24x24`, and `16x16`. You also need 2 copies of your image with ".png" extensions but different resolutions or sizes, `192x192`, `512x512`. To achieve this you can find image converters online that allow choose the converted image resolution or size.
+Convert your image to an icon, which in this case is an image with the `.ico` extension, this one icon needs to have the resolutions, `64x64`, `32x32`, `24x24`, and `16x16`. You also need 2 copies of your image with `.png` extensions but different resolutions or sizes, `192x192`, `512x512`. To achieve this you can find image converters online that allow choose the converted image resolution or size.
 
 
 Alternatively, you can simply get one `.ico` image with any resolution, and a png with any resolution, however this would result in an un-optimized experience.
 
 
-**If you're getting multiple icons with multiple resolutions(Recommended):**
-* Get one icon with resolutions of `64x64`, `32x32`, `24x24`, and `16x16` and name it 
-* Get another icon with a resolution of `192x192`
-* Get another icon with a resolution of `512x512`
-* name
+* Rename the icon, which is the image with the extension of `.ico`, `favicon`
+* Rename the image with the resolution of `192X192`, `logo192`, 
+* Rename the image with the resolution of `512x512`, `logo512`,
+* Navigate to the project folder, then the `public` folder
+* Replace `favicon`, `logo192`, and `logo512` with your respective images 
 
 ## Edit the app config
 Some of the basic features of the app can be modified by editing the app config, in the project folder, go into the `src` folder and open the `app-config.json`. Now we can start changing some basic features.
@@ -52,7 +52,7 @@ You can change the name displayed at the top of app, by changing `name`.
 _Example_; I want the name to `my app`, I'll simply set the name property like this `"name": "my app"`
 
 ### `title` property
-You can change the name displayed on the app's tab, by changing `title`.  
+You can change the name displayed on the pages's tab, by changing `title`.  
 _Example_; I want the name to `my app title`, I'll simply set the name property like this `"title": "my app title"`
 
 ### `homepage` property
