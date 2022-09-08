@@ -6,4 +6,4 @@ If you need any help with anything concerning this app, please select the option
 [I want to deploy this app for residents to use](https://github.com/monum/crowdsourced-map/wiki/How-to-deploy)  
 [I have ideas I'd like to suggest and or I'd like to look at other suggested projects](https://github.com/monum/crowdsourced-map/wiki/How-to-Use)  
 [I couldn't find the solution to my problem in this wiki](https://github.com/monum/crowdsourced-map/issues)  
-[I wanna contact the app developer](https://mail.google.com/mail/u/2/#inbox/FMfcgzGqQSLWsbnCdDmlBXJCkjHrpTTm)
+[I would like to contact the app developer](https://github.com/SalihuDickson)
