@@ -14,4 +14,4 @@ On the map side of the page there should be a circular button with a `+` sign in
 ## Filter Data
 There should be a `filter` button at the top or bottom right of the screen, Click the button and a modal should pop up, you can then go ahead to either filter by title or by neighborhood. After choosing some filters you will be able to see how many matches there are on the `SHOW RESULTS` button. when your satisfied with the filters, click `SHOW RESULTS` to see them.
 
-## 
+[Report a problem with this wiki](https://github.com/monum/crowdsourced-map/issues)
