@@ -44,6 +44,14 @@ Alternatively, you can simply get one `.ico` image with any resolution, and a pn
 * Navigate to the project folder, then the `public` folder
 * Replace `favicon`, `logo192`, and `logo512` with your respective images 
 
+## Change the Marker Icon
+If you'd like to change the marker icons on the map, the first thing you'll need to do is get an svg of the icon you want to replace it with, an svg is an image with the `.svg` extension. If you already have an image that's not an svg, you can use an online converter to convert it to an svg, then:
+* rename the icon `map-marker`
+* Navigate to the project folder, then the `src` folder, and then the `images` folder
+* Replace the file here named `map-marker` or `map-marker.png` with your icon
+
+_Note_; Make sure to remove the `width` and `height` properties in the svg  
+
 ## Edit the app config
 Some of the basic features of the app can be modified by editing the app config, in the project folder, go into the `src` folder and open the `app-config.json`. Now we can start changing some basic features.
 
