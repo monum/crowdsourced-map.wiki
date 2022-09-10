@@ -74,10 +74,9 @@ To set values for these keys, you must create an account on their corresponding 
 _Restrictions_; 
 * The API keys must be valid keys gotten from their respective websites
 * The `name` of the secret key you set in your environment must match up to the `value` property of that key in the `app-config.json` file
-* If you plan to deploy with the github workflow set up in the project file, the environment you set your keys in must be named `PROD`, or you can modify the workflow
-
   
-_Example_; I want to set my `MAPBOX_API_KEY` to `a-new-valid-mapbox-key` and I am using github, I'll simply navigate to the `Environments` section, create a new environment called `PROD`, click to enter the environment, and click `add secret` in the `Environment Secrets` section. I would the enter `REACT_APP_MAPBOX_ACESS_TOKEN` as the name and `a-new-valid-key` as the value.
+_Example_; I want to set my `MAPBOX_API_KEY` to `a-new-valid-mapbox-key` and I am using github. I'll navigate to the `Secrets` > `Actions` section in the repository settings. I would then click `New Repository Secret` and enter `REACT_APP_MAPBOX_ACCESS_TOKEN` in as the Name and `a-new-valid-mapbox-key` as the Secret,
+
 
 ### `URL`
 These hold the URLs for the APIs the app needs for certain data, To get values for these URLs you must create an account on their corresponding websites. For the `MAPBOX_URL`, You need to create an account on the mapbox website and get a base URL. For the `AIRTABLE_URL`, you need to create an account on the airtable website and get a base URL.
