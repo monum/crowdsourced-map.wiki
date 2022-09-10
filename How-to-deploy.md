@@ -101,3 +101,6 @@ After editing some of the details of the app, you might want to check to make su
 * run `npm install`, to install all the necessary dependencies and then
 * run `npm start` 
 * the app should open on your browser
+
+
+[Report a problem with this wiki](https://github.com/monum/crowdsourced-map/issues)
