@@ -68,11 +68,16 @@ This is what comes after the base url in the app's url
 _Restrictions_; The value cannot have any space, special characters or numbers  
 _Example_; I want the homepage to `new-map`, I'll simply set the homepage property like this `"homepage": "/new-map"`  
 
-
-### `map-style` property
-This controls the style of the map, the map style is customizable  
-_Restrictions_; The value of this property has to be a valid map stlye string gotten from mapbox, or the app will break  
-_Example_; I want to change the style to `mapbox://styles/mapbox/dark-v10`, I'll simply set the map-style property like this `"map-style": "mapbox://styles/mapbox/dark-v10"`
+### `MAP_DETAILS` property
+This controls the details of the map, namely `style`, `lat`, `lng`, `zoom`. 
+_Restrictions_; The `style` property has to be a valid map stlye string gotten from mapbox, the `lat` and `lng` properties have to a be valid latitude and a longitude, respectively, the `zoom` property has to be between 0 - 22.  
+_Example_; I want to change the style to `mapbox://styles/mapbox/dark-v10`, I'll simply set the map-style property like this  
+`"MAP_DETAILS": {`  
+   &nbsp;&nbsp; &nbsp;&nbsp; `"style": "mapbox://styles/mapbox/dark-v10",`   
+   &nbsp;&nbsp; &nbsp;&nbsp; `"lat": 42.35,`  
+   &nbsp;&nbsp; &nbsp;&nbsp; `"lng": -71.085,`  
+   &nbsp;&nbsp; &nbsp;&nbsp; `"zoom": 10.1`  
+  `}`
 
 ### `SECRET_KEYS`
 These keys give the app access to the APIs it needs for certain data. These **CANNOT** be modified to any effect in the `app-config.json` file. They have to set as environment variables or secret keys in the run-time environment, for security reasons.  
@@ -92,8 +97,8 @@ These hold the URLs for the APIs the app needs for certain data, To get values f
 _Restrictions_; The URL values must be valid URL string gotten from their respective websites  
 _Example_; I want to set my `MAPBOX_URL` to `a-valid-mapbox-url`, I'll simply set the `value` property of `MAPBOX_URL` like this  
  `"MAPBOX_URL": {`  
-      `"description": "The mapbox URL the map uses",`  
-      `"value": "a-valid-mapbox-url"`  
+   &nbsp;&nbsp; &nbsp;&nbsp;   `"description": "The mapbox URL the map uses",`  
+   &nbsp;&nbsp; &nbsp;&nbsp;   `"value": "a-valid-mapbox-url"`  
     `}`
 
 ## Test the app
